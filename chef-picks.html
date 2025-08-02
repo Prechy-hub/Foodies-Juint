@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chef Picks</title>
+    <link rel="stylesheet" href="chef-picks.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font-awesome.css">
+    <link rel="stylesheet" href="hover.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Chef Picks</h1>
+        <p>Welcome to Chef Picks! Whether you're looking to lose weight, gain muscle, or manage a health condition, our chefs are here to craft diet suggestions tailored just for you.</p>
+    </header>
+    <main>
+        <!-- Introduction Section -->
+        <section class="intro">
+            <img src="IIMAGES/chef picks/778a9823eb483f2fe9a0a4329df983c2.jpg" alt="Healthy Meal" class="intro-image">
+            <h2>How It Works</h2>
+            <p>Simply share your dietary preferences, goals, and restrictions with us, and let our chefs do the rest! Explore personalized plans and recommendations crafted just for you.</p>
+        </section>
+        
+        <!-- User Preferences Form -->
+        <section class="form-container">
+            <h2>Personalize Your Diet Plan</h2>
+            <form action="#" method="post">
+                <label for="goal">Your Goal:</label>
+                <select id="goal" name="goal" required>
+                    <option value="weight-loss">Lose Weight</option>
+                    <option value="weight-gain">Gain Weight</option>
+                    <option value="health">Health Management</option>
+                </select>
+                
+                <label for="diet">Dietary Restrictions:</label>
+                <input type="text" id="diet" name="diet" placeholder="e.g., Vegetarian, Gluten-Free">
+
+                <label for="favorites">Favorite Foods:</label>
+                <input type="text" id="favorites" name="favorites" placeholder="e.g., Pasta, Mango">
+
+                <label for="avoid">Foods to Avoid:</label>
+                <input type="text" id="avoid" name="avoid" placeholder="e.g., Dairy, Peanuts">
+
+                <label for="health">Health Conditions:</label>
+                <textarea id="health" name="health" rows="4" placeholder="Describe any health-related concerns"></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        
+        <!-- Chef Recommendations Section -->
+        <section class="recommendations">
+            <h2>Chef Recommendations</h2>
+            <div class="recommendation">
+                <img src="IIMAGES/chef picks/Japanese-Teriyaki-Chicken-Stir-Fry-Recipe.jpg" alt="Dish 1">
+                <p>Quinoa Salad with Grilled Vegetables</p>
+            </div>
+            <div class="recommendation">
+                <img src="IIMAGES/chef picks/OIP.jpeg" alt="Dish 2">
+                <p>Chicken Stir-Fry with Brown Rice</p>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <h2>Success Stories</h2>
+            <blockquote>
+                <p>"Chef Picks helped me lose 10 kg in just 3 months! The personalized plans were exactly what I needed." – Jane D.</p>
+            </blockquote>
+            <blockquote>
+                <p>"As someone with gluten intolerance, I was thrilled by the attention to detail. Highly recommend!" – John S.</p>
+            </blockquote>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2025 Foodies Juint. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
